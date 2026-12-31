@@ -1,6 +1,6 @@
 # Women's hair loss treatment prices online, January 2027
 
-Oral minoxidil for women starts at $12/mo (Wisp, 3-month subscription), spironolactone starts at $17/mo (Wisp, 3-month subscription) and minoxidil for the scalp starts at $12.67/mo (Hers). 88 prices at 36 US sellers, each read on the seller's own page between 22 Dec 2026 and 31 Dec 2026.
+Oral minoxidil for women starts at $12/mo (Wisp, 3-month subscription), spironolactone starts at $17/mo (Wisp, 3-month subscription) and minoxidil for the scalp starts at $12.67/mo (Hers). 82 prices at 34 US sellers, each read on the seller's own page between 22 Dec 2026 and 31 Dec 2026.
 
 Compounded medicines are mixed by a pharmacy and are not FDA-approved.
 
@@ -15,7 +15,6 @@ Some of these pills hold a second medicine; the name says so.
 | [Wisp](https://hairlosscompare.com/providers/wisp?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Oral Minoxidil for Female Hair Loss, 3-month subscription | **$12/mo** |  | 24 Dec 2026 |
 | [RedBox Rx](https://hairlosscompare.com/providers/redbox-rx?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Minoxidil tablet (generic Loniten), 90 tablets | **from $15/mo** | 3-month plan | 23 Dec 2026 |
 | [Happy Head](https://hairlosscompare.com/providers/happy-head?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Oral Minoxidil 1.25 mg for Women (12-month plan) | **$17/mo** |  | 27 Dec 2026 |
-| [Strut Health](https://hairlosscompare.com/providers/strut-health?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Oral Minoxidil Tablets (Retail), 1.25 mg daily dose | **$18.33/mo** | 3-month plan | 27 Dec 2026 |
 | [PlexusDx](https://hairlosscompare.com/providers/plexusdx?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Oral Minoxidil (2.5 mg tablet, for men and women) | **$19/mo** | 12-month plan | 27 Dec 2026 |
 | [Avono Health](https://hairlosscompare.com/providers/avono-health?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Minoxidil Tablet (2.5 mg, for men and women) | **$21.58/mo** | 12-month plan | 27 Dec 2026 |
 | [DoctorAdam](https://hairlosscompare.com/providers/doctoradam?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Lush Lox Oral Minoxidil 2.5 mg tablet (men & women) | **from $25/mo** |  | 28 Dec 2026 |
@@ -34,7 +33,6 @@ Some of these pills hold a second medicine; the name says so.
 | [Surna Health](https://hairlosscompare.com/providers/surna-health?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Low-dose oral minoxidil daily tablet for men and women | **$49/mo** | 3-month plan | 31 Dec 2026 |
 | [System Labs](https://hairlosscompare.com/providers/system-labs?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Crown for Women daily chewable (minoxidil 1.25 or 2.5 mg + GHK-Cu 1 mg + hyaluronic acid 1 mg, 6-month supply) | **$55/mo** | compounded, not FDA-approved | 30 Dec 2026 |
 | [NuCore Health](https://hairlosscompare.com/providers/nucore-health?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Women's Daily Growth Formula (Oral Minoxidil 1 mg / Biotin 25 mg, 6-month plan) | **$69/mo** | compounded, not FDA-approved | 27 Dec 2026 |
-| [RxSpan MD](https://hairlosscompare.com/providers/rxspan-md?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Minoxidil Tablet | **$69/mo** |  | 24 Dec 2026 |
 | [Reboost](https://hairlosscompare.com/providers/reboost?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Oral minoxidil 2.5 mg tablet (compounded) | **from $79/mo** | compounded, not FDA-approved | 27 Dec 2026 |
 | [Join Luma](https://hairlosscompare.com/providers/join-luma?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Women's Complete Hair Growth Pill Rx (minoxidil, vitamin E and biotin) | **$89/mo** | compounded, not FDA-approved | 27 Dec 2026 |
 | [Row Telehealth](https://hairlosscompare.com/providers/row-telehealth?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Minoxidil 2.5 mg + biotin, vitamin D3 and K2 (dissolving tablet) | **$99/mo** | compounded, not FDA-approved | 29 Dec 2026 |
@@ -53,7 +51,6 @@ Some of these pills hold a second medicine; the name says so.
 | [VevaMD](https://hairlosscompare.com/providers/vevamd?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Oral spironolactone tablet for women (12-month plan) | **$49/mo** |  | 28 Dec 2026 |
 | [Avono Health](https://hairlosscompare.com/providers/avono-health?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Spironolactone Tablet | **$59/mo** |  | 27 Dec 2026 |
 | [Gimme Care](https://hairlosscompare.com/providers/gimme-care?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Hair Rebalance oral capsules for women (spironolactone + minoxidil + biotin, 6-month supply) | **$59/mo** | compounded, not FDA-approved | 26 Dec 2026 |
-| [RxSpan MD](https://hairlosscompare.com/providers/rxspan-md?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Spironolactone Tablet | **$59/mo** |  | 24 Dec 2026 |
 | [Happy Head](https://hairlosscompare.com/providers/happy-head?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Topical Spironolactone & Minoxidil for Women Under 50 | **$63.20/mo** | compounded, not FDA-approved | 23 Dec 2026 |
 | [Goprolean](https://hairlosscompare.com/providers/goprolean?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Women's Hair Loss: Compounded Minoxidil 1 mg / Spironolactone 60 mg (one-time pack) | **$79/mo** | compounded, not FDA-approved | 29 Dec 2026 |
 | [Vital Step](https://hairlosscompare.com/providers/vital-step?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Vital Hair 7-in-1 for Women capsule (spironolactone 25 mg, minoxidil 1.25 mg and five nutrients) | **$135/mo** | compounded, not FDA-approved | 22 Dec 2026 |
@@ -89,23 +86,12 @@ Neither medicine is for a woman who is or may become pregnant.
 | [Goprolean](https://hairlosscompare.com/providers/goprolean?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Women's Hair Loss: Compounded Topical Finasteride 0.1% / Minoxidil 6% (one-time pack) | **$79/mo** | compounded, not FDA-approved | 29 Dec 2026 |
 | [NuCore Health](https://hairlosscompare.com/providers/nucore-health?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Women's Target Growth Formula (Dutasteride 0.1% / Minoxidil 5% / Tretinoin 0.025% drops, 6-month plan) | **$79/mo** | compounded, not FDA-approved | 27 Dec 2026 |
 
-## At a pharmacy, with a prescription you already have
-
-These prices are for the medicine alone. A clinic's price usually pays for the online visit as well.
-
-| Pharmacy | Medicine | Price | Terms | Read on its page |
-| --- | --- | --- | --- | --- |
-| [Mark Cuban Cost Plus Drugs](https://hairlosscompare.com/providers/cost-plus-drugs?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Spironolactone 25mg Tablet, 30 count | **$5.90/mo** |  | 27 Dec 2026 |
-| [Mark Cuban Cost Plus Drugs](https://hairlosscompare.com/providers/cost-plus-drugs?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Spironolactone 50mg Tablet, 30 count | **$5.99/mo** |  | 27 Dec 2026 |
-| [Mark Cuban Cost Plus Drugs](https://hairlosscompare.com/providers/cost-plus-drugs?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) | Minoxidil 2.5mg Tablet (Generic for Loniten), 30 count | **$6.52/mo** |  | 27 Dec 2026 |
-
 ## Codes to enter at checkout
 
 | Seller | Code | What it takes off, in the seller's words | Last seen |
 | --- | --- | --- | --- |
 | Vital Step | `hairlosscompare50` | Use code hairlosscompare50 for $50 off your first order of a 6-month or 12-month plan on any Vital Step hair treatment (does not apply to 1-month or 3-month plans). | 9 Dec 2026 |
 | Reboost | `SUPER50` | Weight Loss, ED, Hair Loss - use this coupon for a 50$ discount! | 27 Dec 2026 |
-| RxSpan MD | `STARTNOW` | Save 10% on any order ... use code STARTNOW | 29 Dec 2026 |
 | Wisp | `TREAT2026` | Save 25% on prescription treatment, comprehensive support, and wellness essentials with code TREAT2026 at checkout. | 29 Dec 2026 |
 | Telezen MD | `TELE50ZEN` | Save $50 on your first order: TELE50ZEN | 30 Dec 2026 |
 | Alloy | `CHEERS20` | New Customers: Save 20% on your first order with code: CHEERS20 | 31 Dec 2026 |
@@ -125,7 +111,7 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## Files
 
-- [`womens-hair-loss-prices.csv`](womens-hair-loss-prices.csv): the table
 - [`womens-hair-loss-prices.json`](womens-hair-loss-prices.json): the same as JSON
+- [`womens-hair-loss-prices.csv`](womens-hair-loss-prices.csv): the table
 
 Compiled by [HairLossCompare.com](https://hairlosscompare.com/data?utm_source=github&utm_medium=referral&utm_campaign=prices_2027_01) on 31 Dec 2026, CC BY 4.0. Free API and MCP server: https://hairlosscompare.com/api/mcp. Prices change, so check the clinic's page before you order. This is not medical advice.
